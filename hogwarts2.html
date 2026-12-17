@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Музыкальный вечер в Хогвартсе</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 55px 20px;
+    color: #f4e8cf;
+    font-family: 'Montserrat', sans-serif;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            #633b35 0%,
+            transparent 55%
+        ),
+        linear-gradient(
+            145deg,
+            #100e19,
+            #351b24 55%,
+            #100e19
+        );
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.crest {
+    font-size: 55px;
+    color: #d7b878;
+    margin-bottom: 20px;
+    text-shadow: 0 0 25px #d7b87855;
+}
+
+.subtitle {
+    color: #c9a96e;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 8vw, 70px);
+    font-weight: 600;
+    margin: 18px 0;
+    color: #e8cf9e;
+    line-height: 1.05;
+}
+
+.divider {
+    width: 110px;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #c9a96e,
+        transparent
+    );
+    margin: 28px auto;
+}
+
+.description {
+    color: #d0c0ad;
+    line-height: 1.9;
+    font-size: 14px;
+    max-width: 590px;
+    margin: 25px auto;
+}
+
+.form-card {
+    background: #f2e9d8;
+    border: 2px solid #c5a66d;
+    border-radius: 5px;
+    padding: 12px;
+    box-shadow: 0 20px 70px #0008;
+    overflow: hidden;
+}
+
+.form-header {
+    text-align: center;
+    color: #49352b;
+    padding: 20px 10px 12px;
+}
+
+.form-symbol {
+    font-size: 30px;
+    color: #a27c43;
+}
+
+.form-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    margin: 8px 0 10px;
+}
+
+.form-header p {
+    color: #786454;
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin: auto;
+}
+
+.form-divider {
+    width: 90px;
+    height: 1px;
+    background: #c5a66d;
+    margin: 22px auto;
+}
+
+iframe {
+    display: block;
+    width: 100%;
+    min-height: 1250px;
+    border: none;
+    border-radius: 3px;
+    background: white;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #c9a96e;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    letter-spacing: 1px;
+}
+
+.footer-small {
+    color: #a99476;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    margin-top: 12px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 35px 10px;
+    }
+
+    .form-card {
+        padding: 5px;
+    }
+
+    iframe {
+        min-height: 1450px;
+    }
+
+    .subtitle {
+        letter-spacing: 2px;
+        font-size: 9px;
+    }
+
+    .form-header h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="header">
+
+        <div class="crest">✧</div>
+
+        <div class="subtitle">
+            Школа чародейства и волшебства
+        </div>
+
+        <h1>
+            Музыкальный вечер<br>
+            в Хогвартсе
+        </h1>
+
+        <div class="divider"></div>
+
+        <p class="description">
+            Добро пожаловать в Хогвартс!
+
+            В честь Дня Гарри Поттера мы готовим
+            особенный музыкальный вечер.
+
+            Помогите нам создать идеальный плейлист!
+            Предложите песни, которые вы хотели бы
+            услышать на нашей праздничной дискотеке.
+        </p>
+
+        <div class="divider"></div>
+
+    </header>
+
+    <main class="form-card">
+
+        <div class="form-header">
+
+            <div class="form-symbol">✦</div>
+
+            <h2>Ваш музыкальный выбор</h2>
+
+            <p>
+                Каждому волшебному вечеру нужна
+                подходящая музыка.
+
+                Заполните анкету и помогите
+                составить плейлист для нашей дискотеки!
+            </p>
+
+            <div class="form-divider"></div>
+
+        </div>
+
+        <iframe
+            src="https://docs.google.com/forms/d/e/1FAIpQLSen4ZnAyOBtidDOSJDkVN6odbYYbPvFpnrpQFjuAikyLh18XA/viewform?embedded=true"
+            title="Музыкальные пожелания для дискотеки"
+            loading="lazy">
+            Загрузка анкеты…
+        </iframe>
+
+    </main>
+
+    <footer class="footer">
+
+        Пусть музыка объединит все факультеты!
+
+        <div class="footer-small">
+            МУЗЫКАЛЬНЫЙ ВЕЧЕР В ХОГВАРТСЕ
+        </div>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
